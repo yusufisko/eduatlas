@@ -755,3 +755,17 @@ showInfo.addEventListener("click", function() {
     infoBox.scrollIntoView({ behavior: "smooth" });
   }
 });
+
+// Hakkımızda kısmını yükle
+fetch('about.json')
+    .then(response => response.json())
+    .then(data => {
+        document.getElementById("about-text").textContent = data.about;
+    })
+    .catch(error => {
+        console.error("Hakkımızda yüklenemedi:", error);
+    });
+
+{
+    about: "Sitemiz, dünya çapındaki üniversiteleri kolayca karşılaştırabilmeniz için hazırlanmış modern bir prototiptir. Öğrencilerin doğru bilgiye hızlıca ulaşabilmesi, eğitim fırsatlarını karşılaştırabilmesi ve yurt dışı üniversite araştırmalarını daha kolay yapabilmesi amacıyla geliştirilmiştir. Bu alanı dilediğiniz gibi düzenleyerek kendinize göre uyarlayabilirsiniz."
+}
