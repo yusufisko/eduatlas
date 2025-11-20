@@ -1,0 +1,124 @@
+/* ---------- GENEL AYARLAR ---------- */
+body {
+  margin: 0;
+  font-family: 'Segoe UI', Tahoma, sans-serif;
+  background-color: #f5f6fa;
+  color: #333;
+}
+
+a {
+  text-decoration: none;
+}
+
+/* ---------- ÜST BAR ---------- */
+header {
+  background-color: #004aad;
+  color: white;
+  padding: 15px 30px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  position: sticky;
+  top: 0;
+  z-index: 100;
+}
+
+header .logo {
+  font-size: 22px;
+  font-weight: bold;
+}
+
+header nav a {
+  color: white;
+  margin-left: 20px;
+  font-weight: 500;
+}
+
+header nav a:hover, header nav a.active {
+  text-decoration: underline;
+}
+
+/* ---------- ANA İÇERİK ---------- */
+main {
+  text-align: center;
+  margin-top: 80px;
+  padding: 0 20px;
+}
+
+.intro h2 {
+  font-size: 24px;
+  margin-bottom: 10px;
+}
+
+.intro p {
+  color: #555;
+  margin-bottom: 30px;
+}
+
+/* ---------- SEÇİM BÖLÜMÜ ---------- */
+select, button {
+  padding: 10px 15px;
+  font-size: 16px;
+  margin: 10px;
+  border: 1px solid #ccc;
+  border-radius: 6px;
+}
+
+button {
+  background-color: #004aad;
+  color: white;
+  cursor: pointer;
+  border: none;
+}
+
+button:hover {
+  background-color: #003580;
+}
+
+button:disabled {
+  background-color: #7a9ac7;
+  cursor: not-allowed;
+}
+
+/* ---------- BİLGİ KUTUSU ---------- */
+.info-box {
+  margin: 30px auto;
+  background: white;
+  display: inline-block;
+  padding: 25px;
+  border-radius: 10px;
+  box-shadow: 0 0 10px rgba(0,0,0,0.1);
+  text-align: left;
+  max-width: 500px;
+}
+
+.info-box h3 {
+  margin-top: 0;
+  color: #004aad;
+}
+
+/* ---------- ALT BÖLÜM ---------- */
+footer {
+  text-align: center;
+  margin-top: 100px;
+  padding: 20px;
+  background-color: #f0f0f0;
+  color: #555;
+  font-size: 14px;
+}
+
+/* ---------- RESPONSİVE ---------- */
+@media (max-width: 600px) {
+  header {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+
+  header nav {
+    margin-top: 10px;
+  }
+
+  .info-box {
+    width: 90%;
+  }
+}
