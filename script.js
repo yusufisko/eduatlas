@@ -515,6 +515,170 @@ const universitiesData = {
       sıralama: "Dünya 251-300.",
       açıklama: "Hohenheim Üniversitesi, tarım ve biyocuk programlarıyla tanınır."
     }
+  },
+  ca: {
+     "University of Toronto": {
+    ülke: "Kanada",
+    şehir: "Toronto, Ontario",
+    sıralama: "Dünya 21.",
+    açıklama: "Kanada'nın en büyük ve en prestijli araştırma üniversitelerinden biridir. Tıp, mühendislik, yapay zeka, işletme ve beşeri bilimler alanlarında dünya çapında üne sahiptir."
+  },
+  "McGill University": {
+    ülke: "Kanada",
+    şehir: "Montréal, Québec",
+    sıralama: "Dünya 49.",
+    açıklama: "Kanada'nın en tanınmış üniversitelerinden biri olup tıp, hukuk, mühendislik ve temel bilimlerde güçlüdür. Uluslararası öğrenci oranı yüksektir."
+  },
+  "University of British Columbia": {
+    ülke: "Kanada",
+    şehir: "Vancouver, British Columbia",
+    sıralama: "Dünya 41.",
+    açıklama: "Çevre bilimi, mühendislik, orman bilimleri ve sosyal bilimlerde öne çıkan büyük bir araştırma üniversitesidir."
+  },
+  "University of Waterloo": {
+    ülke: "Kanada",
+    şehir: "Waterloo, Ontario",
+    sıralama: "Dünya 158.",
+    açıklama: "Bilgisayar bilimi ve mühendislik programlarıyla ünlüdür. Dünyanın en büyük co-op sistemlerinden birine sahiptir."
+  },
+  "University of Alberta": {
+    ülke: "Kanada",
+    şehir: "Edmonton, Alberta",
+    sıralama: "Dünya 109.",
+    açıklama: "Enerji araştırmaları, mühendislik, tıp ve tarım bilimlerinde dünya standartlarında bir kurumdur."
+  },
+  "McMaster University": {
+    ülke: "Kanada",
+    şehir: "Hamilton, Ontario",
+    sıralama: "Dünya 103.",
+    açıklama: "Özellikle tıp ve sağlık bilimleri alanındaki yenilikçi eğitim modeliyle tanınır."
+  },
+  "Université de Montréal": {
+    ülke: "Kanada",
+    şehir: "Montréal, Québec",
+    sıralama: "Dünya 111.",
+    açıklama: "Fransızca eğitim veren büyük bir araştırma üniversitesi. Biyomedikal araştırmalar, mühendislik ve sosyal bilimlerde güçlüdür."
+  },
+  "University of Calgary": {
+    ülke: "Kanada",
+    şehir: "Calgary, Alberta",
+    sıralama: "Dünya 201-250.",
+    açıklama: "Enerji, mühendislik ve uygulamalı bilimler alanlarında uzmanlaşmıştır."
+  },
+  "Queen's University": {
+    ülke: "Kanada",
+    şehir: "Kingston, Ontario",
+    sıralama: "Dünya 251-300.",
+    açıklama: "Kanada'nın köklü üniversitelerinden biri. İşletme, hukuk ve mühendislik alanlarında güçlüdür."
+  },
+  "Western University": {
+    ülke: "Kanada",
+    şehir: "London, Ontario",
+    sıralama: "Dünya 201-250.",
+    açıklama: "İşletme (Ivey), sosyal bilimler ve sağlık alanında güçlü eğitim sunar."
+  },
+  "University of Ottawa": {
+    ülke: "Kanada",
+    şehir: "Ottawa, Ontario",
+    sıralama: "Dünya 177.",
+    açıklama: "Kanada'nın iki dilli (Fransızca/İngilizce) en büyük üniversitesidir. Hukuk, sosyal bilimler ve politika alanlarında öne çıkar."
+  },
+  "Simon Fraser University": {
+    ülke: "Kanada",
+    şehir: "Burnaby, British Columbia",
+    sıralama: "Dünya 251-300.",
+    açıklama: "Bilgisayar bilimi, iletişim, sanat ve çevre bilimlerinde güçlüdür."
+  },
+  "Dalhousie University": {
+    ülke: "Kanada",
+    şehir: "Halifax, Nova Scotia",
+    sıralama: "Dünya 301-350.",
+    açıklama: "Deniz bilimleri, hukuk ve sağlık programları ile tanınan bir araştırma üniversitesidir."
+  },
+  "Université Laval": {
+    ülke: "Kanada",
+    şehir: "Québec City, Québec",
+    sıralama: "Dünya 251-300.",
+    açıklama: "Köklü ve Fransızca eğitim veren bir kurum. Tarım, orman bilimleri, mühendislik ve sağlık alanlarında güçlüdür."
+  },
+  "University of Saskatchewan": {
+    ülke: "Kanada",
+    şehir: "Saskatoon, Saskatchewan",
+    sıralama: "Dünya 351-400.",
+    açıklama: "Veterinerlik, tarım, tıp ve biyolojik bilimlerde öne çıkan bir araştırma üniversitesidir."
+  },
+  "Concordia University": {
+    ülke: "Kanada",
+    şehir: "Montréal, Québec",
+    sıralama: "Dünya 501-600.",
+    açıklama: "İletişim, mühendislik, tasarım ve işletme programlarıyla bilinir. Öğrenci toplulukları oldukça aktiftir."
+  },
+  "Carleton University": {
+    ülke: "Kanada",
+    şehir: "Ottawa, Ontario",
+    sıralama: "Dünya 501-600.",
+    açıklama: "Medya, iletişim, mühendislik, kamu politikası ve uluslararası ilişkiler alanlarında güçlüdür."
+  },
+  "York University": {
+    ülke: "Kanada",
+    şehir: "Toronto, Ontario",
+    sıralama: "Dünya 351-400.",
+    açıklama: "Kanada'nın en büyük üniversitelerinden biri; hukuk, işletme ve sosyal bilimlerde ünlüdür."
+  },
+  "Memorial University of Newfoundland": {
+    ülke: "Kanada",
+    şehir: "St. John's, Newfoundland",
+    sıralama: "Dünya 501-600.",
+    açıklama: "Deniz bilimleri, mühendislik ve yer bilimi araştırmalarıyla tanınır."
+  },
+  "University of Guelph": {
+    ülke: "Kanada",
+    şehir: "Guelph, Ontario",
+    sıralama: "Dünya 401-500.",
+    açıklama: "Tarım, gıda bilimi, veterinerlik ve çevre alanlarında Kanada’nın en iyi üniversitelerindendir."
+  },
+  "Toronto Metropolitan University": {
+    ülke: "Kanada",
+    şehir: "Toronto, Ontario",
+    sıralama: "Dünya 601-800.",
+    açıklama: "Kent odaklı bir üniversite; medya, tasarım, mühendislik ve işletme alanlarında öne çıkar."
+  },
+  "University of Victoria": {
+    ülke: "Kanada",
+    şehir: "Victoria, British Columbia",
+    sıralama: "Dünya 351-400.",
+    açıklama: "Deniz bilimleri, mühendislik ve çevre bilimlerinde güçlüdür."
+  },
+  "University of New Brunswick": {
+    ülke: "Kanada",
+    şehir: "Fredericton, New Brunswick",
+    sıralama: "Dünya 601-800.",
+    açıklama: "Kanada'nın en eski üniversitelerinden biri; mühendislik ve bilgisayar bilimleri ile tanınır."
+  },
+  "University of Regina": {
+    ülke: "Kanada",
+    şehir: "Regina, Saskatchewan",
+    sıralama: "Dünya 801-1000.",
+    açıklama: "Enerji, çevre bilimleri ve uygulamalı araştırmalarda öne çıkar."
+  },
+  "University of Lethbridge": {
+    ülke: "Kanada",
+    şehir: "Lethbridge, Alberta",
+    sıralama: "Dünya 1201-1500.",
+    açıklama: "Sanat, sosyal bilimler ve çevre alanlarında güçlü küçük bir araştırma üniversitesidir."
+  },
+  "Lakehead University": {
+    ülke: "Kanada",
+    şehir: "Thunder Bay, Ontario",
+    sıralama: "Dünya 801-1000.",
+    açıklama: "Ormancılık, sağlık bilimleri, mühendislik ve doğal kaynaklar alanlarında güçlüdür."
+  },
+  "University of Windsor": {
+    ülke: "Kanada",
+    şehir: "Windsor, Ontario",
+    sıralama: "Dünya 501-600.",
+    açıklama: "Otomotiv mühendisliği, hukuk ve işletme programlarıyla bilinir."
+  }
   }
 };
 
@@ -533,6 +697,7 @@ function populateCountries() {
       case "usa": countryName = "Amerika Birleşik Devletleri"; break;
       case "uk": countryName = "Birleşik Krallık"; break;
       case "germany": countryName = "Almanya"; break;
+      case "ca": countryName = "Kanada"; break;
       default: countryName = countryCode; break;
     }
     option.value = countryCode;
