@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Eğitim Atlası - Yurt Dışı Üniversiteler</title>
+  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+<body>
+  <div class="container">
+    <header>
+      <h1 class="logo">EğitimAtlası</h1> 
+      
+      <nav>
+        <input type="text" id="quickSearch" placeholder="Üniversite adı yazın (Örn: Harvard)...">
+        <div id="searchResults" class="search-results-dropdown"></div>                       
+        <navlinks>
+          <a href="#" class="active">Anasayfa</a>
+          <a href="hakkimizda.html">Hakkımızda</a>
+          <a href="contact.html">İletişim</a>
+        </navlinks>        
+      </nav>
+    </header>
+
+    <main>
+      <section class="intro">
+        <h2>Yurt Dışı Üniversite Bilgi Platformu</h2>
+        <p>Hızlı arama yapabilir veya filtreleri kullanarak detaylara ulaşabilirsin.</p>
+        
+        
+      </section>
+
+      <section class="selectors">
+        <select id="countrySelect">
+          <option value="">Ülke Seçiniz</option>
+        </select>
+
+        <select id="universitySelect" disabled>
+          <option value="">Önce ülke seçiniz</option>
+        </select>
+
+        <button id="showInfo" disabled>Detayları Gör</button>
+        <button id="compareBtn" class="secondary-btn">Karşılaştırma Listesine Ekle</button>
+      </section>
+
+      <section id="comparisonPanel" class="comparison-panel" style="display:none;">
+        <h3>Karşılaştırma ( <span id="compareCount">0</span> / 2 )</h3>
+        <div class="compare-items" id="compareItems"></div>
+        <button id="startCompare" disabled>Şimdi Karşılaştır</button>
+        <button id="clearCompare">Temizle</button>
+      </section>
+
+      <section id="infoBox" class="info-box" style="display:none;"></section>
+    </main>
+  </div>
+
+  <footer class="footer">
+    © 2025 EğitimAtlası | Ramazan Ayınız Mübarek Olsun.
+  </footer>
+
+  <script src="dataset.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>
